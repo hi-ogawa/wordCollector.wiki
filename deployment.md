@@ -1,4 +1,4 @@
-# Current archtecture on production
+## Current archtecture on production
 
 - Domain:
  - Registrar: [Muumuu Domain](https://muumuu-domain.com/)
@@ -9,7 +9,7 @@
  - Instance: `word collector`
  - Elastic IP: `52.69.132.73`
 - S3: `hiogawa.wordcollector.production0`
-- RDS: `test(MySQL)`
+- RDS(MySQL): `test`
 - IAP: `hiogawa`
 
-# Provisining
+## Provisining
